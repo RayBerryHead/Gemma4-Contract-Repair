@@ -1,3 +1,5 @@
+> **English summary:** Verification-gated software repair across 16 historical bug lineages (*PrivateCacheWitness* and *CivilTimeGuard*), with paired repair branches, regression checks (`Q0/U/V/E`), and provenance hashes. Published patches replay without an API or model weights; original runs evaluated hosted Gemma 4. [Papers](papers/) · [Replay](tools/replay_published.py) · [Repository submission status: `READY_NOT_SUBMITTED`](kaggle/submission-metadata.json).
+
 # PrivateCacheWitness 與 CivilTimeGuard 重現資源
 
 本資源包含兩篇研究的固定案例、Gemma 4 31B 自然修補、對照結果與圖表。先讀 [Cache 稿件](papers/private-cache-witness.md)／[Time 稿件](papers/civil-time-guard.md)。兩篇各8個自然修補lineage、每個2次initial；同一initial分叉B/M，既定4個root/r01另有F完整測試庫對照。兩篇共用runner，不把這份基礎程式當兩次創新。
